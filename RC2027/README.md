@@ -8,4 +8,6 @@ https://public.mdsystem.com/en/web/imds-public-pages/comp-registration/
 
 https://merloop.eu/pricing
 
+https://www.leitungssatz-hub.de/en/robotics-challenge/robotics-challenge-2026/accompanying-research-and-digitization-module/
+
 ...
