@@ -8,7 +8,7 @@ Das Unternehmen entwickelt ganzheitliche Lösungen in den Bereichen Fahrzeugentw
 
 ---
 
-Der Beitrag von **EDAG** zur **Robotik Challenge 2027** des **Transformations-Hub Leitungssatz** (gefördert vom BMWK) für das [**Begleitforschungs- und Digitalisierungsmodul**](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2026/begleitforschungs-und-digitalisierungsmodul/) ist in diesem Repository hinterlegt zur transparenten Bereitstellung der Challenge-Daten und Förderung des offenen Innovationsaustauschs.
+Der Beitrag von **EDAG** zur **Robotik Challenge 2027** des **Transformations-Hub Leitungssatz** (gefördert vom BMWK) ist in diesem Repository hinterlegt zur transparenten Bereitstellung der Challenge-Daten und Förderung des offenen Innovationsaustauschs.
 
 Ziel der Challenge ist die Entwicklung innovativer, robotergestützter Lösungen für die (teil-)automatisierte Montage von Leitungssätzen (Wire Harness).
 
@@ -23,11 +23,11 @@ EDAG stellt als **Engineering-Partner für Fahrzeugentwicklung und Bordnetzsyste
 | Datei                                        | Typ      | Beschreibung                                                           | Link                                                      |
 | -------------------------------------------- | -------- | ---------------------------------------------------------------------- | --------------------------------------------------------- |
 | **`README.md`**                              | Markdown | Diese Projektdokumentation                                             | [Öffnen](README.md)                                       |
-| **`3D Data/`**                               | Ordner   | 3D-Geometriedaten und CAD-bezogene Dateien                             | [Öffnen](3D%20Data/)                                      |
-| **`Robotic_Challenge Geometrie.pdf`**        | PDF      | Geometrische Darstellung und technische Zeichnungen des Leitungssatzes | [Öffnen](Robotic_Challenge%20Geometrie.pdf)               |
-| **`Robotic_Challenge Stromlaufplan.pdf`**    | PDF      | **Stromlaufplan** – Detaillierte elektrische Schaltungsübersicht       | [Öffnen](Robotic_Challenge%20Stromlaufplan.pdf)           |
-| **`Robotic Challenge.kbl`**                  | KBL      | Kabelbaum-Engineering-Daten im KBL-Format                              | [Herunterladen](Robotic%20Challenge.kbl)                  |
-| **`Robotic Challenge_PreevisionExport.vec`** | VEC      | VEC-/PREEvision-Export des Leitungssatzes                              | [Herunterladen](Robotic%20Challenge_PreevisionExport.vec) |
+| **`3D_Data/`**                               | Ordner   | 3D-Geometriedaten und CAD-bezogene Dateien                             | [Öffnen](3D%20Data/)                                      |
+| **`RC4_EDAG_Geometrie.pdf`**                 | PDF      | Geometrische Darstellung und technische Zeichnungen des Leitungssatzes | [Öffnen](RC4_EDAG_Geometrie.pdf)                          |
+| **`RC4_EDAG_Stromlaufplan.pdf`**             | PDF      | **Stromlaufplan** – Detaillierte elektrische Schaltungsübersicht       | [Öffnen](RC4_EDAG_Stromlaufplan.pdf)                      |
+| **`RC4_EDAG_PreevisionExport.kbl`**          | KBL      | Kabelbaum-Engineering-Daten im KBL-Format                              | [Herunterladen](RC4_EDAG_PreevisionExport.kbl)            |
+| **`RC4_EDAG_PreevisionExport.vec`**          | VEC      | Kabelbaum-Engineering-Daten im VEC-Format                              | [Herunterladen](RRC4_EDAG_PreevisionExport.vec)           |
 | **`Stecker10pol.vec`**                       | VEC      | Steckerdaten für den 10-poligen Steckverbinder                         | [Herunterladen](Stecker10pol.vec)                         |
 | **`Stecker1pol.vec`**                        | VEC      | Steckerdaten für den 1-poligen Steckverbinder                          | [Herunterladen](Stecker1pol.vec)                          |
 | **`Stecker2pol.vec`**                        | VEC      | Steckerdaten für den 2-poligen Steckverbinder                          | [Herunterladen](Stecker2pol.vec)                          |
