@@ -267,13 +267,13 @@ Grenzen, die Sie kennen sollten:
 Die Verwaltungsschale enthält diese Submodelle:
 
 | Submodell | Inhalt |
-| --- | --- |
-| Digital Nameplate | Identifikation: Hersteller, Bezeichnung, Teilenummer, Version, Seriennummer |
-| Handover Documentation | Die Originaldateien (KBL/VEC, Bauteilliste, Geometrie, Layout, Simulation) als Dokumente |
-| Technical Data | Kennwerte: Anzahl Stecker, Leitungen, Segmente, Gesamtlänge, Quellformat |
-| Hierarchical Structures | Stückliste (BOM) mit Mengen und Teilenummern |
-| Carbon Footprint | CO2-Abschätzung aus der Bauteilliste (siehe Abschnitt 6) |
-| Process Parameters | Montageablauf nach Produkt-Prozess-Ressource mit Schritten, Zeiten und Ressourcen |
+| --------- | ------ |
+| [Digital Nameplate (IDTA 02006-4-0)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Digital%20nameplate/4/0) | Identifikation: Hersteller, Bezeichnung, Teilenummer, Version, Seriennummer |
+| [Handover Documentation (IDTA 02004-2-0)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Handover%20Documentation/2/0) | Die Originaldateien (KBL/VEC, Bauteilliste, Geometrie, Layout, Simulation) als Dokumente |
+| [Technical Data (IDTA 02003-2-0)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Technical_Data/2/0) | Kennwerte: Anzahl Stecker, Leitungen, Segmente, Gesamtlänge, Quellformat |
+| [Hierarchical Structures (IDTA 02011-1-1)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/1) | Stückliste (BOM) mit Mengen und Teilenummern |
+| [Carbon Footprint (IDTA 02023-1-0)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Carbon%20Footprint/1/0) | CO2-Abschätzung aus der Bauteilliste (siehe Abschnitt 6) |
+| [Process Parameters (IDTA 02031-1)](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Process%20Parameters%20Type/1/0) | Montageablauf nach Produkt-Prozess-Ressource mit Schritten, Zeiten und Ressourcen; ProcessBoM verweist auf die Stückliste |
 
 ### 8.3 AASX-Import
 
