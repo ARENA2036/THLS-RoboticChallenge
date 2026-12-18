@@ -2,7 +2,7 @@
 
 ## 1 Überblick
 
-Der Leitungssatz-Viewer zeigt einen Kabelbaum aus KBL- oder VEC-Daten, prüft die Daten und plant daraus Legebrett, Entnahmetafel und Montageablauf mit Zeiten und Kosten. Diese Anleitung beschreibt Version 4.0.
+Der Leitungssatz-Viewer zeigt einen Kabelbaum aus KBL- oder VEC-Daten, prüft die Daten und plant daraus Legebrett, Entnahmetafel und Montageablauf mit Zeiten und Kosten. Diese Anleitung beschreibt Version 1.0.
 
 **Was der Viewer kann**
 
@@ -33,7 +33,7 @@ Sie brauchen nur einen aktuellen Browser; der Viewer ist eine einzelne HTML-Date
 **Erster Start mit dem Übungsprojekt**
 
 1. Das ZIP-Paket vollständig entpacken; Ordner nicht umbenennen.
-2. `Leitungssatz_Viewer_V4.0.html` per Doppelklick in Chrome oder Edge öffnen.
+2. `Leitungssatz_Viewer_V1.0.html` per Doppelklick in Chrome oder Edge öffnen.
 3. Im Ladefeld *1 · Leitungssatz* auf **Datei laden** klicken und `Projekte/04_Uebungsprojekt/Uebungsleitungssatz_25SR1_ENTWURF.kbl` wählen.
 4. Im Ladefeld *2 · Bauteilliste* `Bauteile.csv` laden.
 5. Im Ladefeld *3 · Geometrie* `Geometrie.json` laden und die Rückfrage bestätigen.
@@ -49,7 +49,7 @@ Die Oberfläche ist von oben nach unten aufgebaut: Datenstand und Exporte, fünf
 
 | Bereich | Inhalt | Zweck |
 | --- | --- | --- |
-| Kopfzeile | Name und Version | Zeigt Version 4.0 und den Hinweis „Arbeitsstand, keine Fertigungsfreigabe“ |
+| Kopfzeile | Name und Version | Zeigt Version und den Hinweis „Arbeitsstand, keine Fertigungsfreigabe“ |
 | Datenstand-Leiste | Auswahl *Datenstand*, **Original exportieren**, **KBL exportieren**, **VEC exportieren**, **AASX exportieren**, **AASX importieren**, **Alles schließen** | Zwischen geladenen Leitungssätzen wechseln und exportieren |
 | Ladefelder 1–5 | Leitungssatz, Bauteilliste, Geometrie, Layout, Zeiten & Kosten | Dateien einzeln laden oder austauschen; Status „Geladen“ mit Dateiname |
 | Statuszeile | Meldung der letzten Aktion | Zeigt Erfolg, Hinweise oder den Grund einer Ablehnung |
