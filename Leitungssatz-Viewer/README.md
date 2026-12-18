@@ -18,6 +18,9 @@ Der Leitungssatz-Viewer zeigt einen Kabelbaum aus KBL- oder VEC-Daten, prüft di
 - Keine Freigabe: Ergebnisse sind Planungsstände, keine Konstruktions-, Fertigungs-, Beschaffungs- oder Roboterfreigabe.
 - Keine Online-Anwendung: alle Dateien bleiben auf Ihrem Rechner.
 
+<img width="1080" height="1120" alt="image" src="https://github.com/user-attachments/assets/1df59d56-430b-4e25-a636-10a1fefca37c" />
+
+
 ## 2 Start und Systemvoraussetzungen
 
 Sie brauchen nur einen aktuellen Browser; der Viewer ist eine einzelne HTML-Datei ohne Installation.
@@ -89,6 +92,8 @@ Laden Sie immer zuerst den Leitungssatz in Feld 1; alle anderen Dateien beziehen
 | 5 · Zeiten & Kosten | Simulation.json | für Kosten | Zeiten je Vorgang, Stundensätze, Losparameter |
 
 **Empfohlene Reihenfolge:** Leitungssatz → Bauteilliste → Geometrie → Layout → Zeiten & Kosten.
+
+<img width="1344" height="738" alt="image" src="https://github.com/user-attachments/assets/0bf1bed3-88c5-41af-851d-d30009aa2754" />
 
 **VEC-Dateien**
 
