@@ -20,7 +20,8 @@ Wir laden Unternehmen, Forschungseinrichtungen und Technologieanbieter ein, inno
 |----------|--------------------------------------------|---------------------|-------------------------------------------------|
 | [Robotik Challenge 2024](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2024/)   | Steckerbestückung                          | Abgeschlossen       | [RC2024](https://github.com/ARENA2036/THLS-RoboticChallenge/tree/main/RC2024) |
 | [Robotik Challenge 2025](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2025/)   | Herstellung von Teilleitungssätzen         | Abgeschlossen       | [RC2025](https://github.com/ARENA2036/THLS-RoboticChallenge/tree/main/RC2025) | 
-| **[Robotik Challenge 2026](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2026/)**   | **Hybride Leitungssatzfertigung**          | **Aktuell**         | [**RC2026**](https://github.com/ARENA2036/THLS-RoboticChallenge/tree/main/RC2026) | 
+| [Robotik Challenge 2026](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2026/)   | Hybride Leitungssatzfertigung              | Abgeschlossen       | [RC2026](https://github.com/ARENA2036/THLS-RoboticChallenge/tree/main/RC2026) | 
+| **[Robotik Challenge 2026](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2027/)**   | **Materialzuführung und Weiterverarbeitung**      | **Aktuell**         | [**RC2027**](https://github.com/ARENA2036/THLS-RoboticChallenge/tree/main/RC2027) | 
 
 Die Aufgaben bauen auf den vorherigen Challenges auf und führen diese konsequent in Richtung **seriennaher, integrierter Automatisierung** weiter.
 
@@ -43,9 +44,9 @@ Die Aufgaben bauen auf den vorherigen Challenges auf und führen diese konsequen
 
 - [Transformations-Hub Leitungssatz](https://www.leitungssatz-hub.de)
 - [Robotik Challenge Hauptseite](https://www.leitungssatz-hub.de/robotik-challenge/)
-- [Robotik Challenge 2026](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2026/)
+- [Robotik Challenge 2027](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2027/)
 - [Begleitforschungs- und Digitalisierungsmodul](https://www.leitungssatz-hub.de/robotik-challenge/robotik-challenge-2026/begleitforschungs-und-digitalisierungsmodul/)
-- [Innovationsforum Leitungssatz](https://www.leitungssatz-hub.de/termine-veranstaltungen/innovationsforum-leitungssatz-2026/)
+- [Innovationsforum Leitungssatz](https://www.leitungssatz-hub.de/termine-veranstaltungen/innovationsforum-leitungssatz-2027/)
 - [ARENA2036](https://arena2036.de)
 
 ---
