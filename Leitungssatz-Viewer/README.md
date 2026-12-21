@@ -18,7 +18,9 @@ Der Leitungssatz-Viewer zeigt einen Kabelbaum aus KBL- oder VEC-Daten, prüft di
 - Keine Freigabe: Ergebnisse sind Planungsstände, keine Konstruktions-, Fertigungs-, Beschaffungs- oder Roboterfreigabe.
 - Keine Online-Anwendung: alle Dateien bleiben auf Ihrem Rechner.
 
-<img width="1080" height="1120" alt="image" src="https://github.com/user-attachments/assets/1df59d56-430b-4e25-a636-10a1fefca37c" />
+<img width="1400" height="700" alt="image" src="https://github.com/user-attachments/assets/002083e5-d9d3-4812-9b5b-d318f79a7d88" />
+
+
 
 
 ## 2 Start und Systemvoraussetzungen
