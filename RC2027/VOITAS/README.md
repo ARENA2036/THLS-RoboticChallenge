@@ -18,7 +18,8 @@ Der Beitrag von VOITAS zur Robotik Challenge 2027 des Transformations-Hub Leitun
 Ziel der Challenge ist die Entwicklung innovativer, robotergestützter Lösungen für die (teil-)automatisierte Montage von Leitungssätzen (Wire Harness).
 
 VOITAS stellt als Spezialist für digitales Kabelbaum-Engineering das realistische digitale Modell des für die Challenge verwendeten Leitungssatzes sowie die zugehörigen technischen Unterlagen bereit.
-<img width="3387" height="1143" alt="image" src="https://github.com/user-attachments/assets/c365fac3-df01-4708-9ecc-4bc629a5eedd" />
+
+<img width="2720" height="1925" alt="image" src="https://github.com/user-attachments/assets/d45525f9-d97e-4ddf-8048-f48c9d542496" />
 
 ---
 
