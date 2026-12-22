@@ -14,7 +14,7 @@ Ziel der Challenge ist die Entwicklung innovativer, robotergestützter Lösungen
 
 SmartCable stellt als **Spezialist für digitales Kabelbaum-Engineering** das realistische **digitale Modell** des für die Challenge verwendeten Leitungssatzes sowie die zugehörigen technischen Unterlagen bereit.
 
-<img width="2653" height="1865" alt="image" src="https://github.com/user-attachments/assets/4f07c275-78f3-4623-92b9-44ff8c074c26" />
+<img width="3815" height="2032" alt="image" src="https://github.com/user-attachments/assets/cb173a53-4a0d-457f-8260-4931b1bdd8d9" />
 
 ---
 
@@ -23,12 +23,12 @@ SmartCable stellt als **Spezialist für digitales Kabelbaum-Engineering** das re
 | Datei | Typ | Beschreibung | Link |
 |-------|-----|-------------|------|
 | **`README.md`** | Markdown | Diese Projektdokumentation | [Öffnen](README.md) |
-| **`smartCable_LSRC4_BOM_V1.xlsx`** | Excel | **Bill of Materials (Stückliste)** – Auflistung aller Komponenten inkl. Mengen und Artikelnummern | [Herunterladen](smartCable_LSRC4_BOM_V1.xlsx) |
-| **`smartCable_LSRC4_KBL_V1.kbl`** | KBL | Kabelbaum-Engineering-Daten (Version 1) – Vollständiges digitales Modell des Leitungssatzes | [Herunterladen](smartCable_LSRC4_KBL_V1.kbl) |
-| **`smartCable_LSRC4_Konfiguration_V1.xlsx`** | Excel | Konfigurationsdatei – Detaillierte technische Parameter und Einstellungen | [Herunterladen](smartCable_LSRC4_Konfiguration_V1.xlsx) |
-| **`smartCable_LSRC4_Leitungssatzzeichnung_V1.pdf`** | PDF | **Leitungssatzzeichnung** – Technische Zeichnung des gesamten Kabelbaums | [Öffnen](smartCable_LSRC4_Leitungssatzzeichnung_V1.pdf) |
-| **`smartCable_LSRC4_Systemplan_V1.pdf`** | PDF | **Systemplan** – Übersichtliche Darstellung des Gesamtsystems und der Komponentenverbindungen | [Öffnen](smartCable_LSRC4_Systemplan_V1.pdf) |
-| **`smartCable_LSRC4_WireList_V1.xlsx`** | Excel | **Wire List** – Detaillierte Liste aller Drähte mit Längen, Querschnitten, Farben und Enden | [Herunterladen](smartCable_LSRC4_WireList_V1.xlsx) |
+| **`smartCable_LSRC4_BOM_V23.xlsx`** | Excel | **Bill of Materials (Stückliste)** – Auflistung aller Komponenten inkl. Mengen und Artikelnummern | [Herunterladen](smartCable_LSRC4_BOM_V23.xlsx) |
+| **`smartCable_LSRC4_KBL_V23.kbl`** | KBL | Kabelbaum-Engineering-Daten (Version 1) – Vollständiges digitales Modell des Leitungssatzes | [Herunterladen](smartCable_LSRC4_KBL_V23.kbl) |
+| **`smartCable_LSRC4_Konfiguration_V23.xlsx`** | Excel | Konfigurationsdatei – Detaillierte technische Parameter und Einstellungen | [Herunterladen](smartCable_LSRC4_Konfiguration_V23.xlsx) |
+| **`smartCable_LSRC4_Leitungssatzzeichnung_V23.pdf`** | PDF | **Leitungssatzzeichnung** – Technische Zeichnung des gesamten Kabelbaums | [Öffnen](smartCable_LSRC4_Leitungssatzzeichnung_V23.pdf) |
+| **`smartCable_LSRC4_Systemplan_V23.pdf`** | PDF | **Systemplan** – Übersichtliche Darstellung des Gesamtsystems und der Komponentenverbindungen | [Öffnen](smartCable_LSRC4_Systemplan_V23.pdf) |
+| **`smartCable_LSRC4_WireList_V23.xlsx`** | Excel | **Wire List** – Detaillierte Liste aller Drähte mit Längen, Querschnitten, Farben und Enden | [Herunterladen](smartCable_LSRC4_WireList_V23.xlsx) |
 
 ---
 
